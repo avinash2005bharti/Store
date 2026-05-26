@@ -1,0 +1,62 @@
+.navbar{
+
+    width: 100%;
+
+    padding: 20px 40px;
+
+    border-bottom: 2px solid black;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background: white;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+}
+
+.logo{
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-links{
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-links a{
+
+    text-decoration: none;
+
+    color: black;
+
+    font-size: 18px;
+
+    font-weight: 500;
+}
+
+.role{
+
+    padding: 8px 15px;
+
+    border: 2px solid black;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+}
+.nav-profile {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid white;
+}

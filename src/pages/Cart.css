@@ -1,0 +1,45 @@
+.cart-page{
+
+    padding: 40px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+.empty{
+
+    text-align: center;
+
+    margin-top: 50px;
+}
+
+.total{
+
+    margin-top: 30px;
+
+    padding-top: 20px;
+
+    border-top: 2px solid black;
+
+    font-size: 22px;
+
+    font-weight: bold;
+}
+.buy-btn{
+    margin-top:20px;
+    padding:14px 28px;
+    border:none;
+    background:#16a34a;
+    color:white;
+    font-size:18px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.buy-btn:hover{
+    transform:translateY(-2px);
+}

@@ -1,0 +1,152 @@
+.products-page{
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    padding: 30px;
+
+    background: #f5f5f5;
+}
+
+.products-heading{
+
+    text-align: center;
+
+    margin-bottom: 30px;
+
+    font-size: 40px;
+}
+
+.products-grid{
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap: 25px;
+}
+
+.product-card{
+
+    background: white;
+
+    border: 2px solid black;
+
+    border-radius: 20px;
+
+    padding: 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+    transition: 0.3s;
+}
+
+.product-card:hover{
+
+    transform: translateY(-5px);
+}
+
+.product-card img{
+
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: contain;
+}
+
+.product-card h3{
+
+    font-size: 18px;
+}
+
+.product-card p{
+
+    font-size: 20px;
+
+    font-weight: bold;
+}
+
+.product-card button{
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: black;
+
+    color: white;
+
+    cursor: pointer;
+}
+.controls{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-bottom:20px;
+
+    flex-wrap:wrap;
+}
+
+.controls input,
+.controls select{
+
+    padding:10px;
+
+    border:2px solid black;
+
+    border-radius:10px;
+}
+/* PAGINATION */
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 40px 0;
+    flex-wrap: wrap;
+}
+
+.pagination button {
+    padding: 10px 16px;
+    border: none;
+    outline: none;
+    background: #f1f1f1;
+    color: #333;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    min-width: 45px;
+}
+
+.pagination button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.pagination button.active {
+    background: #2563eb;
+    color: white;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.4);
+}
+
+.pagination button:disabled {
+    background: #d1d5db;
+    color: #888;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}

@@ -1,0 +1,127 @@
+.cart-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 20px;
+    gap: 20px;
+    background: white;
+}
+
+.cart-card img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.cart-info {
+    flex: 1;
+}
+
+.cart-info h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.cart-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.cart-actions button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    background: black;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* Tablet Devices (768px and below) */
+@media (max-width: 768px) {
+    .cart-card {
+        padding: 15px;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .cart-card img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .cart-info h3 {
+        font-size: 16px;
+    }
+
+    .cart-actions button {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+}
+
+/* Mobile Devices (480px and below) */
+@media (max-width: 480px) {
+    .cart-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .cart-card img {
+        width: 100%;
+        max-width: 150px;
+        height: 150px;
+        align-self: center;
+    }
+
+    .cart-info {
+        width: 100%;
+    }
+
+    .cart-info h3 {
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+
+    .cart-actions {
+        width: 100%;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .cart-actions button {
+        width: 100%;
+        padding: 10px;
+        font-size: 14px;
+    }
+}
+
+/* Extra Small Devices (320px and below) */
+@media (max-width: 320px) {
+    .cart-card {
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .cart-card img {
+        max-width: 120px;
+        height: 120px;
+    }
+
+    .cart-info h3 {
+        font-size: 14px;
+        margin-bottom: 5px;
+    }
+
+    .cart-actions button {
+        padding: 8px;
+        font-size: 12px;
+    }
+}
